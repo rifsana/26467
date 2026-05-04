@@ -121,7 +121,7 @@ export default function PriorityInboxPage() {
         exclusive
         onChange={handleTypeChange}
         size="small"
-        sx={{ mb: 2 }}
+        sx={{ mb: 2, flexWrap: "wrap" }}
       >
         {TYPES.map((t) => (
           <ToggleButton key={t} value={t}>{t}</ToggleButton>

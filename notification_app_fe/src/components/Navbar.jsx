@@ -23,18 +23,18 @@ export default function Navbar() {
             startIcon={<NotificationsIcon />}
             onClick={() => navigate("/")}
             variant={location.pathname === "/" ? "outlined" : "text"}
-            sx={{ borderColor: "white", color: "white" }}
+            sx={{ borderColor: "white", color: "white", minWidth: 0 }}
           >
-            All
+            <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>All</Box>
           </Button>
           <Button
             color="inherit"
             startIcon={<StarIcon />}
             onClick={() => navigate("/priority")}
             variant={location.pathname === "/priority" ? "outlined" : "text"}
-            sx={{ borderColor: "white", color: "white" }}
+            sx={{ borderColor: "white", color: "white", minWidth: 0 }}
           >
-            Priority Inbox
+            <Box component="span" sx={{ display: { xs: "none", sm: "inline" } }}>Priority Inbox</Box>
           </Button>
         </Box>
       </Toolbar>
